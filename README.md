@@ -1,39 +1,66 @@
-# StudioSpace
+# StudioSpace — Client
 
-**Peer-to-Peer Creative Workspace & Production Studio Sharing Platform**
+### Peer-to-Peer Creative Workspace & Production Studio Sharing Platform
 
-StudioSpace is a platform where creative professionals can discover, share, and book production studios and creative workspaces.
+StudioSpace is a modern platform that connects creative professionals with studio owners, allowing users to discover, share, and book creative workspaces.
 
 ## Live Website
+
 https://b14-a08-cat-harry.vercel.app/
 
-## Features
-- User authentication and registration
-- Browse available creative studios
-- View studio details
-- Add and manage studio listings
-- Book available studios
-- Protected routes for authenticated users
+## Key Features
 
-## Technology Stack
+- Secure user registration and authentication using Better Auth.
+- Browse creative studios across different categories.
+- View detailed studio information, pricing, capacity, and amenities.
+- Add, update, and delete personal studio listings.
+- Book studios by selecting preferred dates and time slots.
+- View and manage personal bookings.
+- Protected routes for authenticated users.
+- Responsive and user-friendly interface.
+
+## Technologies Used
+
 - Next.js
-- React
+- React.js
+- JavaScript
 - Tailwind CSS
-- Node.js
-- Express.js
-- MongoDB
 - Better Auth
+- JWT Authentication
+- MongoDB Atlas
+- Vercel
 
-## Installation
+## Local Installation
 
-1. Clone the repository.
-2. Navigate to the client directory.
-3. Install dependencies using `npm install`.
-4. Configure the required environment variables.
-5. Run `npm run dev`.
+```bash
+git clone https://github.com/GM-FARIHA-TASNIM/B14-A08-Client.git
+cd B14-A08-Client/client
+npm install
+npm run dev
+```
+
+Configure the required environment variables before starting the application.
 
 ## Environment Variables
-Configure the required environment variables before running the project. Never commit secret keys or database credentials.
 
-## Login Credentials
-Add examiner credentials here before submission.
+```env
+NEXT_PUBLIC_API_URL=
+NEXT_PUBLIC_BETTER_AUTH_URL=
+BETTER_AUTH_URL=
+BETTER_AUTH_SECRET=
+MONGODB_URI=
+```
+
+## Server Repository
+
+https://github.com/GM-FARIHA-TASNIM/B14-A08-Server
+
+## Backend API
+
+https://studiospace-server-gv67.onrender.com
+
+## Deployment
+
+- Frontend: Vercel
+- Backend: Render
+- Database: MongoDB Atlas
